@@ -3,66 +3,113 @@
   
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1320"/>
-      <stop offset="50%" stop-color="#0d1726"/>
-      <stop offset="100%" stop-color="#09111e"/>
+      <stop offset="0%" stop-color="#09111e"/>
+      <stop offset="50%" stop-color="#0c1729"/>
+      <stop offset="100%" stop-color="#070e1a"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="15%" cy="30%" r="60%">
-      <stop offset="0%" stop-color="#00d8ff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00d8ff" stop-opacity="0"/>
+    <radialGradient id="glowLeft" cx="14%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="85%" cy="75%" r="55%">
-      <stop offset="0%" stop-color="#1e40af" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#1e40af" stop-opacity="0"/>
+    <radialGradient id="glowRight" cx="88%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.6"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <rect x="1" y="1" width="858" height="263" rx="18" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
-  <rect x="1" y="1" width="858" height="263" rx="18" fill="url(#glowLeft)"/>
-  <rect x="1" y="1" width="858" height="263" rx="18" fill="url(#glowRight)"/>
+  <rect x="1" y="1" width="858" height="263" rx="18" fill="url(#glowLeft)" class="glow-breath"/>
+  <rect x="1" y="1" width="858" height="263" rx="18" fill="url(#glowRight)" class="glow-breath"/>
+  <rect x="48" y="1" width="764" height="2" rx="1" fill="url(#topBeam)"/>
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-  </style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+  @keyframes blinkCursor {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0.1; }
+  }
+  @keyframes ringPulse {
+    0%, 100% { opacity: 0.55; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.04); }
+  }
+  @keyframes glowBreath {
+    0%, 100% { opacity: 0.75; }
+    50% { opacity: 1; }
+  }
+  @keyframes growBar {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+  @keyframes tilePulse {
+    0%, 100% { opacity: 0.72; }
+    50% { opacity: 1; }
+  }
+
+  .cursor-blink {
+    animation: blinkCursor 1.05s infinite;
+  }
+  .ring-pulse {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: ringPulse 2.8s ease-in-out infinite;
+  }
+  .glow-breath {
+    animation: glowBreath 3.6s ease-in-out infinite;
+  }
+  .bar-anim {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: growBar 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .tile-pulse {
+    animation: tilePulse 3s ease-in-out infinite;
+  }
+</style>
   
     <text x="32" y="42" fill="#38bdf8" font-size="22" font-weight="800" class="sans">Language Stack</text>
     <text x="32" y="64" fill="#64748b" font-size="13" class="sans">Repository-weighted technologies</text>
-    <text x="828" y="44" text-anchor="end" fill="#64748b" font-size="12" class="mono">&gt; stack.scan _</text>
+    <text x="828" y="44" text-anchor="end" fill="#64748b" font-size="12" class="mono">&gt; stack.scan <tspan fill="#22d3ee" class="cursor-blink">_</tspan></text>
     
       <circle cx="36" cy="92" r="4.5" fill="#A97BFF"/>
       <text x="50" y="96" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Kotlin</text>
       <text x="290" y="96" text-anchor="end" fill="#64748b" font-size="12" class="mono">51%</text>
-      <rect x="315" y="87" width="490" height="8" rx="4" fill="#131f33"/>
-      <rect x="315" y="87" width="235" height="8" rx="4" fill="#A97BFF"/>
+      <rect x="315" y="87" width="490" height="8" rx="4" fill="#121e31"/>
+      <rect x="315" y="87" width="250" height="8" rx="4" fill="#A97BFF" class="bar-anim" style="animation-delay:0.00s"/>
     
       <circle cx="36" cy="124" r="4.5" fill="#3178c6"/>
       <text x="50" y="128" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">TypeScript</text>
       <text x="290" y="128" text-anchor="end" fill="#64748b" font-size="12" class="mono">47%</text>
-      <rect x="315" y="119" width="490" height="8" rx="4" fill="#131f33"/>
-      <rect x="315" y="119" width="216" height="8" rx="4" fill="#3178c6"/>
+      <rect x="315" y="119" width="490" height="8" rx="4" fill="#121e31"/>
+      <rect x="315" y="119" width="230" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.12s"/>
     
       <circle cx="36" cy="156" r="4.5" fill="#f1e05a"/>
       <text x="50" y="160" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">JavaScript</text>
       <text x="290" y="160" text-anchor="end" fill="#64748b" font-size="12" class="mono">2%</text>
-      <rect x="315" y="151" width="490" height="8" rx="4" fill="#131f33"/>
-      <rect x="315" y="151" width="9" height="8" rx="4" fill="#f1e05a"/>
+      <rect x="315" y="151" width="490" height="8" rx="4" fill="#121e31"/>
+      <rect x="315" y="151" width="10" height="8" rx="4" fill="#f1e05a" class="bar-anim" style="animation-delay:0.24s"/>
     
       <circle cx="36" cy="188" r="4.5" fill="#e34c26"/>
       <text x="50" y="192" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">HTML</text>
       <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">0%</text>
-      <rect x="315" y="183" width="490" height="8" rx="4" fill="#131f33"/>
-      <rect x="315" y="183" width="4" height="8" rx="4" fill="#e34c26"/>
+      <rect x="315" y="183" width="490" height="8" rx="4" fill="#121e31"/>
+      <rect x="315" y="183" width="8" height="8" rx="4" fill="#e34c26" class="bar-anim" style="animation-delay:0.36s"/>
     
       <circle cx="36" cy="220" r="4.5" fill="#663399"/>
       <text x="50" y="224" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">CSS</text>
       <text x="290" y="224" text-anchor="end" fill="#64748b" font-size="12" class="mono">0%</text>
-      <rect x="315" y="215" width="490" height="8" rx="4" fill="#131f33"/>
-      <rect x="315" y="215" width="4" height="8" rx="4" fill="#663399"/>
+      <rect x="315" y="215" width="490" height="8" rx="4" fill="#121e31"/>
+      <rect x="315" y="215" width="8" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.48s"/>
     
   
 </svg>
