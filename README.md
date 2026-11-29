@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=siddiqui-furqan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F85098502%3Fu%3D1c71bfde4a3c6d66e0acd38f8e4a91da39ce4bc1%26v%3D4" alt="Furqan Siddiqui" />
+  <img src="./assets/hero.svg" alt="Furqan Siddiqui" />
 </p>
 
 <p align="center">
@@ -7,20 +7,14 @@
   <sub>Building in public on <a href="https://github.com/siddiqui-furqan">GitHub</a></sub>
 </p>
 
-<br/>
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=siddiqui-furqan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F85098502%3Fu%3D1c71bfde4a3c6d66e0acd38f8e4a91da39ce4bc1%26v%3D4" alt="Top Projects" />
+  <img src="./assets/projects.svg" alt="Top Projects" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=siddiqui-furqan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F85098502%3Fu%3D1c71bfde4a3c6d66e0acd38f8e4a91da39ce4bc1%26v%3D4" alt="Tech Stack" />
+  <img src="./assets/stack.svg" alt="Language Stack" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=siddiqui-furqan&theme=neon" alt="Contribution Activity" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=siddiqui-furqan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F85098502%3Fu%3D1c71bfde4a3c6d66e0acd38f8e4a91da39ce4bc1%26v%3D4" alt="Say Hello" />
+  <img src="./assets/activity.svg" alt="Contribution Activity" />
 </p>
