@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <defs><style>
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+</style></defs>
+  <rect width="900" height="240" rx="12" fill="#f4f1ea" />
+  <path d="M0 12 Q0 0 12 0 L888 0 Q900 0 900 12 L900 36 L0 36 Z" fill="#3b82f6" />
+  <text x="28" y="23" class="mono" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="1.5">EQUALIZER  ·  26 WEEKS</text>
+  <g fill="#3b82f6"><rect x="36" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="56" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="76" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="96" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="116" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="136" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="156" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="176" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="196" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="216" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="236" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="256" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="276" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="296" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="316" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="336" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="356" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="376" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="396" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="416" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="436" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="456" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="476" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="496" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="516" y="194" width="14" height="10" rx="2" opacity="0.35" /><rect x="536" y="194" width="14" height="10" rx="2" opacity="0.35" /></g>
+  <text x="610" y="76" class="mono" font-size="11" font-weight="700" fill="#6b7280" letter-spacing="1">ON REPEAT</text>
+  <text x="610" y="102" class="sans" font-size="24" font-weight="800" fill="#111827">0 days</text>
+  <text x="610" y="134" class="mono" font-size="11" font-weight="700" fill="#6b7280" letter-spacing="1">LONGEST PLAY</text>
+  <text x="610" y="160" class="sans" font-size="24" font-weight="800" fill="#111827">0 days</text>
+  <text x="610" y="192" class="mono" font-size="11" font-weight="700" fill="#6b7280" letter-spacing="1">PLAYS THIS YEAR</text>
+  <text x="610" y="218" class="sans" font-size="24" font-weight="800" fill="#111827">0</text>
+</svg>
