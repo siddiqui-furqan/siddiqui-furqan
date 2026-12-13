@@ -101,9 +101,9 @@
     
       <circle cx="36" cy="188" r="4.5" fill="#663399"/>
       <text x="50" y="192" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">CSS</text>
-      <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">13%</text>
+      <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">14%</text>
       <rect x="315" y="183" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="183" width="64" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.36s"/>
+      <rect x="315" y="183" width="69" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.36s"/>
     
       <circle cx="36" cy="220" r="4.5" fill="#e34c26"/>
       <text x="50" y="224" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">HTML</text>
