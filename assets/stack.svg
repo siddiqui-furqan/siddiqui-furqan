@@ -83,27 +83,27 @@
     
       <circle cx="36" cy="92" r="4.5" fill="#f1e05a"/>
       <text x="50" y="96" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">JavaScript</text>
-      <text x="290" y="96" text-anchor="end" fill="#64748b" font-size="12" class="mono">41%</text>
+      <text x="290" y="96" text-anchor="end" fill="#64748b" font-size="12" class="mono">45%</text>
       <rect x="315" y="87" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="87" width="201" height="8" rx="4" fill="#f1e05a" class="bar-anim" style="animation-delay:0.00s"/>
+      <rect x="315" y="87" width="221" height="8" rx="4" fill="#f1e05a" class="bar-anim" style="animation-delay:0.00s"/>
     
       <circle cx="36" cy="124" r="4.5" fill="#A97BFF"/>
       <text x="50" y="128" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Kotlin</text>
-      <text x="290" y="128" text-anchor="end" fill="#64748b" font-size="12" class="mono">23%</text>
+      <text x="290" y="128" text-anchor="end" fill="#64748b" font-size="12" class="mono">21%</text>
       <rect x="315" y="119" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="119" width="113" height="8" rx="4" fill="#A97BFF" class="bar-anim" style="animation-delay:0.12s"/>
+      <rect x="315" y="119" width="103" height="8" rx="4" fill="#A97BFF" class="bar-anim" style="animation-delay:0.12s"/>
     
       <circle cx="36" cy="156" r="4.5" fill="#3178c6"/>
       <text x="50" y="160" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">TypeScript</text>
-      <text x="290" y="160" text-anchor="end" fill="#64748b" font-size="12" class="mono">21%</text>
+      <text x="290" y="160" text-anchor="end" fill="#64748b" font-size="12" class="mono">19%</text>
       <rect x="315" y="151" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="151" width="103" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.24s"/>
+      <rect x="315" y="151" width="93" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.24s"/>
     
       <circle cx="36" cy="188" r="4.5" fill="#663399"/>
       <text x="50" y="192" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">CSS</text>
-      <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">14%</text>
+      <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">13%</text>
       <rect x="315" y="183" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="183" width="69" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.36s"/>
+      <rect x="315" y="183" width="64" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.36s"/>
     
       <circle cx="36" cy="220" r="4.5" fill="#e34c26"/>
       <text x="50" y="224" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">HTML</text>
