@@ -95,9 +95,9 @@
     
       <circle cx="36" cy="156" r="4.5" fill="#3178c6"/>
       <text x="50" y="160" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">TypeScript</text>
-      <text x="290" y="160" text-anchor="end" fill="#64748b" font-size="12" class="mono">19%</text>
+      <text x="290" y="160" text-anchor="end" fill="#64748b" font-size="12" class="mono">20%</text>
       <rect x="315" y="151" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="151" width="93" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.24s"/>
+      <rect x="315" y="151" width="98" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.24s"/>
     
       <circle cx="36" cy="188" r="4.5" fill="#663399"/>
       <text x="50" y="192" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">CSS</text>
