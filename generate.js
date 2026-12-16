@@ -218,7 +218,7 @@ async function main() {
   `));
 
   // 2. PROJECTS SVG
-  const featured = repos.slice(0, 4);
+  const featured = repos.filter(r => r.name !== USERNAME).slice(0, 4);
   const projectCards = featured.map((r, i) => {
     const x = 28 + (i % 2) * 408;
 const y = 58 + Math.floor(i / 2) * 210;
