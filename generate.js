@@ -218,9 +218,10 @@ async function main() {
   `));
 
   // 2. PROJECTS SVG
-  const featured = repos.slice(0, 2);
+  const featured = repos.slice(0, 4);
   const projectCards = featured.map((r, i) => {
-    const x = 28 + i * 408;
+    const x = 28 + (i % 2) * 408;
+const y = 58 + Math.floor(i / 2) * 210;
     const topLang = r.languages.edges[0];
     const totalRepoBytes = r.languages.edges.reduce((a, b) => a + b.size, 0) || 1;
     const pct = topLang ? Math.round((topLang.size / totalRepoBytes) * 100) : 100;
@@ -230,7 +231,7 @@ async function main() {
     const dashOffset = circumference - (pct / 100) * circumference;
 
     return `
-      <g transform="translate(${x}, 58)">
+      <g transform="translate(${x}, ${y})">
         <rect width="396" height="198" rx="14" fill="#08111e" stroke="#1b3658" stroke-width="1.2"/>
         <circle cx="18" cy="22" r="3.5" fill="#22d3ee" class="tile-pulse"/>
         <text x="28" y="26" fill="#64748b" font-size="11" class="mono">${esc(r.name)}</text>
@@ -248,7 +249,7 @@ async function main() {
     `;
   }).join('');
 
-  fs.writeFileSync('assets/projects.svg', cardShell(860, 282, `
+  fs.writeFileSync('assets/projects.svg', cardShell(860, 492, `
     <text x="28" y="34" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.5" class="mono">PROJECTS.LIST   <tspan fill="#64748b" font-weight="400">./projects.sh --all</tspan></text>
     <text x="832" y="34" text-anchor="end" fill="#64748b" font-size="12" class="mono">${u.repositories.totalCount} projects</text>
     ${projectCards}
