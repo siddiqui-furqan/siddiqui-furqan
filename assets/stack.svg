@@ -83,9 +83,9 @@
     
       <circle cx="36" cy="92" r="4.5" fill="#dea584"/>
       <text x="50" y="96" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Rust</text>
-      <text x="290" y="96" text-anchor="end" fill="#64748b" font-size="12" class="mono">48%</text>
+      <text x="290" y="96" text-anchor="end" fill="#64748b" font-size="12" class="mono">47%</text>
       <rect x="315" y="87" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="87" width="235" height="8" rx="4" fill="#dea584" class="bar-anim" style="animation-delay:0.00s"/>
+      <rect x="315" y="87" width="230" height="8" rx="4" fill="#dea584" class="bar-anim" style="animation-delay:0.00s"/>
     
       <circle cx="36" cy="124" r="4.5" fill="#f1e05a"/>
       <text x="50" y="128" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">JavaScript</text>
@@ -101,15 +101,15 @@
     
       <circle cx="36" cy="188" r="4.5" fill="#3178c6"/>
       <text x="50" y="192" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">TypeScript</text>
-      <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">10%</text>
+      <text x="290" y="192" text-anchor="end" fill="#64748b" font-size="12" class="mono">11%</text>
       <rect x="315" y="183" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="183" width="49" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.36s"/>
+      <rect x="315" y="183" width="54" height="8" rx="4" fill="#3178c6" class="bar-anim" style="animation-delay:0.36s"/>
     
       <circle cx="36" cy="220" r="4.5" fill="#663399"/>
       <text x="50" y="224" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">CSS</text>
-      <text x="290" y="224" text-anchor="end" fill="#64748b" font-size="12" class="mono">7%</text>
+      <text x="290" y="224" text-anchor="end" fill="#64748b" font-size="12" class="mono">6%</text>
       <rect x="315" y="215" width="490" height="8" rx="4" fill="#121e31"/>
-      <rect x="315" y="215" width="34" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.48s"/>
+      <rect x="315" y="215" width="29" height="8" rx="4" fill="#663399" class="bar-anim" style="animation-delay:0.48s"/>
     
   
 </svg>
